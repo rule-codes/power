@@ -1,0 +1,9 @@
+description: "Power for Swift: energy per time, in watts, as a kind of quantity."
+topics:
+  - primitives
+  - quantity
+  - physics
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: atoms
