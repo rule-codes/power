@@ -1,4 +1,3 @@
-/// Power: how fast energy flows, stored in watts.
 public enum Power {}
 
 extension Power: Quantity.Kind {
@@ -6,10 +5,8 @@ extension Power: Quantity.Kind {
 }
 
 extension Power {
-    /// An amount of power, its scalar in watts.
     public typealias Value<Scalar> = Tagged<Power, Scalar>
 
-    /// An amount of power given in watts.
     @inlinable
     public static func watts<Scalar>(_ scalar: Scalar) -> Value<Scalar> {
         amount(scalar)
